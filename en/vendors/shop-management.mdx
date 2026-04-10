@@ -1,0 +1,540 @@
+---
+title: Shop Management
+description: 'Manage your online shop and product catalog effectively'
+---
+
+<img src="/Vendor Shop.png" alt="Vendor Shop" />
+
+## Your Digital Storefront
+
+Your vendor shop is where buyers discover and explore your products. Effective shop management increases visibility, engagement, and sales inquiries.
+
+## Shop Dashboard Overview
+
+<CardGroup cols={2}>
+  <Card title="Product Catalog" icon="box">
+    Manage all your product listings
+  </Card>
+  <Card title="Shop Analytics" icon="chart-line">
+    Track views, clicks, and inquiries
+  </Card>
+  <Card title="Inventory Status" icon="warehouse">
+    Update stock availability
+  </Card>
+  <Card title="Order Inquiries" icon="envelope">
+    Respond to buyer requests
+  </Card>
+</CardGroup>
+
+## Managing Products
+
+### Adding New Products
+
+<Steps>
+  <Step title="Navigate to Products">
+    Go to Dashboard → My Shop → Add Product
+  </Step>
+  <Step title="Enter Product Details">
+    Fill in all required information
+  </Step>
+  <Step title="Upload Images">
+    Add high-quality product photos
+  </Step>
+  <Step title="Set Pricing">
+    Configure pricing and MOQ
+  </Step>
+  <Step title="Publish">
+    Review and publish to marketplace
+  </Step>
+</Steps>
+
+### Product Information Fields
+
+<ResponseField name="Product Name" type="text" required>
+  Clear, descriptive product name (max 100 characters)
+</ResponseField>
+
+<ResponseField name="Category" type="select" required>
+  Select primary product category
+</ResponseField>
+
+<ResponseField name="Description" type="textarea" required>
+  Detailed product description (500-2000 characters)
+</ResponseField>
+
+<ResponseField name="Specifications" type="textarea">
+  Technical specifications and features
+</ResponseField>
+
+<ResponseField name="Price" type="number">
+  Price per unit (optional, can show "Contact for Price")
+</ResponseField>
+
+<ResponseField name="MOQ" type="number" required>
+  Minimum order quantity
+</ResponseField>
+
+<ResponseField name="Lead Time" type="text">
+  Production and delivery timeframe
+</ResponseField>
+
+<ResponseField name="Stock Status" type="select" required>
+  - In Stock
+  - Made to Order
+  - Pre-Order
+  - Out of Stock
+</ResponseField>
+
+## Product Images
+
+### Image Requirements
+
+<Check>Minimum 1200x1200px resolution</Check>
+<Check>White or neutral background preferred</Check>
+<Check>Multiple angles (front, side, detail)</Check>
+<Check>File format: JPG or PNG</Check>
+<Check>File size: Under 5MB per image</Check>
+<Check>Up to 10 images per product</Check>
+
+### Image Best Practices
+
+<Tabs>
+  <Tab title="Main Image">
+    - Product on white background
+    - Full product view
+    - Professional lighting
+    - High resolution
+    - This appears in search results
+  </Tab>
+  
+  <Tab title="Detail Shots">
+    - Close-ups of features
+    - Material texture
+    - Quality details
+    - Unique characteristics
+    - Craftsmanship
+  </Tab>
+  
+  <Tab title="Lifestyle Images">
+    - Product in use
+    - Scale reference
+    - Application examples
+    - Packaging
+    - Variations
+  </Tab>
+</Tabs>
+
+<Tip>
+  **Products with 5+ high-quality images receive 60% more inquiries** than those with fewer images.
+</Tip>
+
+## Organizing Your Catalog
+
+### Product Categories
+
+Create logical categories for easy browsing:
+
+<AccordionGroup>
+  <Accordion title="By Product Type" icon="tag">
+    Group similar products together
+    - Raw Materials
+    - Finished Goods
+    - Components
+    - Accessories
+  </Accordion>
+  
+  <Accordion title="By Collection" icon="layer-group">
+    Organize seasonal or themed collections
+    - Spring Collection
+    - Premium Line
+    - Budget Series
+    - New Arrivals
+  </Accordion>
+  
+  <Accordion title="By Application" icon="wrench">
+    Group by use case or industry
+    - Industrial Use
+    - Consumer Products
+    - Export Quality
+    - Domestic Market
+  </Accordion>
+</AccordionGroup>
+
+### Featured Products
+
+Highlight your best offerings:
+
+<CardGroup cols={2}>
+  <Card title="Best Sellers" icon="fire">
+    Products with most inquiries
+  </Card>
+  <Card title="New Arrivals" icon="sparkles">
+    Recently added products
+  </Card>
+  <Card title="Seasonal Items" icon="calendar">
+    Time-sensitive offerings
+  </Card>
+  <Card title="Premium Products" icon="crown">
+    High-value items
+  </Card>
+</CardGroup>
+
+## Pricing Strategies
+
+### Pricing Options
+
+<Tabs>
+  <Tab title="Fixed Pricing">
+    Display specific prices per unit
+    - Best for standard products
+    - Transparent pricing
+    - Builds trust
+    - Filters price-conscious buyers
+  </Tab>
+  
+  <Tab title="Price Range">
+    Show price ranges (e.g., $10-$15)
+    - For variable products
+    - Volume-based pricing
+    - Customization options
+    - Encourages inquiries
+  </Tab>
+  
+  <Tab title="Contact for Price">
+    No price displayed
+    - For custom products
+    - Large orders
+    - Negotiable pricing
+    - B2B focus
+  </Tab>
+</Tabs>
+
+### Volume Discounts
+
+Set up tiered pricing:
+
+```javascript Pricing Tiers
+{
+  "tiers": [
+    {
+      "quantity": "100-500 units",
+      "price": "$10.00",
+      "discount": "Base price"
+    },
+    {
+      "quantity": "501-1000 units",
+      "price": "$9.50",
+      "discount": "5% off"
+    },
+    {
+      "quantity": "1001+ units",
+      "price": "$9.00",
+      "discount": "10% off"
+    }
+  ]
+}
+```
+
+## Inventory Management
+
+### Stock Status Updates
+
+Keep inventory current:
+
+<Steps>
+  <Step title="Regular Updates">
+    Update stock status weekly or when changes occur
+  </Step>
+  <Step title="Low Stock Alerts">
+    Set up notifications for low inventory
+  </Step>
+  <Step title="Seasonal Adjustments">
+    Adjust for seasonal demand
+  </Step>
+  <Step title="Discontinued Items">
+    Mark products as discontinued when needed
+  </Step>
+</Steps>
+
+### Availability Settings
+
+<ResponseField name="In Stock" type="status">
+  Product available for immediate order
+</ResponseField>
+
+<ResponseField name="Made to Order" type="status">
+  Product manufactured upon order
+</ResponseField>
+
+<ResponseField name="Pre-Order" type="status">
+  Accept orders for upcoming production
+</ResponseField>
+
+<ResponseField name="Out of Stock" type="status">
+  Temporarily unavailable (product remains visible)
+</ResponseField>
+
+<ResponseField name="Discontinued" type="status">
+  No longer available (hidden from shop)
+</ResponseField>
+
+## Shop Customization
+
+### Branding Your Shop
+
+<CardGroup cols={2}>
+  <Card title="Shop Banner" icon="image">
+    Header image (1920x400px)
+  </Card>
+  <Card title="Shop Logo" icon="circle">
+    Your company logo
+  </Card>
+  <Card title="Color Scheme" icon="palette">
+    Match your brand colors
+  </Card>
+  <Card title="About Section" icon="info-circle">
+    Shop description
+  </Card>
+</CardGroup>
+
+### Shop Sections
+
+Organize your shop with sections:
+
+<Accordion title="Featured Products">
+  Highlight top products at the top of your shop
+</Accordion>
+
+<Accordion title="Product Collections">
+  Group related products into collections
+</Accordion>
+
+<Accordion title="About Us">
+  Tell your company story
+</Accordion>
+
+<Accordion title="Certifications">
+  Display quality certificates
+</Accordion>
+
+<Accordion title="Contact Information">
+  Make it easy to reach you
+</Accordion>
+
+## Shop Analytics
+
+### Key Metrics to Track
+
+<Tabs>
+  <Tab title="Traffic">
+    - Shop visits
+    - Unique visitors
+    - Page views
+    - Traffic sources
+    - Geographic data
+  </Tab>
+  
+  <Tab title="Engagement">
+    - Product views
+    - Time on page
+    - Click-through rate
+    - Inquiry rate
+    - Bounce rate
+  </Tab>
+  
+  <Tab title="Performance">
+    - Top products
+    - Search rankings
+    - Conversion rate
+    - Response time
+    - Customer satisfaction
+  </Tab>
+</Tabs>
+
+### Using Analytics
+
+<Tip>
+  **Optimize Based on Data:**
+  
+  1. Identify top-performing products
+  2. Improve underperforming listings
+  3. Adjust pricing strategies
+  4. Update product descriptions
+  5. Add more images to popular items
+  6. Respond faster to inquiries
+</Tip>
+
+## SEO Optimization
+
+### Product SEO
+
+<AccordionGroup>
+  <Accordion title="Keywords" icon="key">
+    - Use relevant keywords in titles
+    - Include industry terms
+    - Add location keywords
+    - Use buyer search terms
+  </Accordion>
+  
+  <Accordion title="Descriptions" icon="file-lines">
+    - Write detailed descriptions
+    - Include specifications
+    - Use natural language
+    - Answer common questions
+  </Accordion>
+  
+  <Accordion title="Images" icon="image">
+    - Use descriptive file names
+    - Add alt text
+    - Optimize file size
+    - Include multiple views
+  </Accordion>
+</AccordionGroup>
+
+### Shop SEO Score
+
+Your shop is scored on optimization:
+
+```javascript SEO Scoring
+{
+  "product_titles": 20,      // Keyword-rich titles
+  "descriptions": 20,        // Detailed descriptions
+  "images": 15,              // Quality images with alt text
+  "categories": 10,          // Proper categorization
+  "updates": 10,             // Regular updates
+  "engagement": 15,          // Response rate
+  "completeness": 10,        // All fields filled
+  "total": 100
+}
+```
+
+## Managing Inquiries
+
+### Inquiry Response Best Practices
+
+<Steps>
+  <Step title="Respond Quickly">
+    Reply within 24 hours (faster is better)
+  </Step>
+  <Step title="Be Professional">
+    Use clear, professional language
+  </Step>
+  <Step title="Provide Details">
+    Answer all questions thoroughly
+  </Step>
+  <Step title="Include Pricing">
+    Provide clear pricing information
+  </Step>
+  <Step title="Follow Up">
+    Check in if no response after 3 days
+  </Step>
+</Steps>
+
+<Note>
+  **Vendors who respond within 1 hour receive 3x more orders** than those who respond after 24 hours.
+</Note>
+
+## Bulk Operations
+
+### Managing Multiple Products
+
+<CardGroup cols={2}>
+  <Card title="Bulk Upload" icon="upload">
+    Upload products via CSV
+  </Card>
+  <Card title="Bulk Edit" icon="pen-to-square">
+    Update multiple products at once
+  </Card>
+  <Card title="Bulk Delete" icon="trash">
+    Remove multiple products
+  </Card>
+  <Card title="Bulk Status" icon="toggle-on">
+    Change status for multiple items
+  </Card>
+</CardGroup>
+
+### CSV Import Template
+
+Download and use our CSV template:
+
+```csv Product Import Template
+Product Name,Category,Description,Price,MOQ,Stock Status,Image URL
+"Cotton T-Shirt","Textiles","100% cotton t-shirt",5.99,100,"In Stock","https://..."
+"Denim Jeans","Textiles","Premium denim jeans",19.99,50,"In Stock","https://..."
+```
+
+## Shop Promotion
+
+### Promotional Tools
+
+<Tabs>
+  <Tab title="Featured Listings">
+    Pay to feature products at top of search results
+  </Tab>
+  
+  <Tab title="Shop Badges">
+    Earn badges for quality and service
+    - Verified Seller
+    - Top Rated
+    - Fast Response
+    - Premium Member
+  </Tab>
+  
+  <Tab title="Special Offers">
+    Create limited-time promotions
+    - Seasonal discounts
+    - Bulk order deals
+    - New customer offers
+  </Tab>
+</Tabs>
+
+## Common Issues
+
+<Warning>
+  **Avoid These Mistakes:**
+  
+  - ❌ Incomplete product information
+  - ❌ Low-quality or missing images
+  - ❌ Outdated pricing
+  - ❌ Slow response to inquiries
+  - ❌ Inaccurate stock status
+  - ❌ Poor product descriptions
+  - ❌ Ignoring analytics
+</Warning>
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card
+    title="Product Showcase"
+    icon="images"
+    href="/en/vendors/product-showcase"
+  >
+    Learn to display products effectively
+  </Card>
+  <Card
+    title="Messaging Guide"
+    icon="envelope"
+    href="/en/vendors/messaging"
+  >
+    Master buyer communication
+  </Card>
+  <Card
+    title="Dashboard Overview"
+    icon="chart-line"
+    href="/en/dashboard/overview"
+  >
+    Track your performance
+  </Card>
+  <Card
+    title="Upgrade to Premium"
+    icon="crown"
+    href="/en/membership/plans"
+  >
+    Get more visibility
+  </Card>
+</CardGroup>
+
+<Check>
+  **Ready to optimize your shop?** Log in to your vendor dashboard and start implementing these strategies.
+</Check>

@@ -1,0 +1,20 @@
+{
+  "name": "uuea-marketplace-docs",
+  "version": "1.0.0",
+  "description": "UUEA Marketplace Documentation",
+  "scripts": {
+    "dev": "mintlify dev",
+    "build": "mintlify build",
+    "preview": "mintlify preview"
+  },
+  "keywords": [
+    "documentation",
+    "marketplace",
+    "b2b"
+  ],
+  "author": "USA-Uzbekistan Entrepreneurs Association",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "mintlify": "latest"
+  }
+}

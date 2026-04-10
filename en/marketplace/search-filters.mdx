@@ -1,0 +1,398 @@
+---
+title: Search & Filters
+description: 'Master advanced search techniques to find the perfect trade partners'
+---
+
+## Advanced Search
+
+The UUEA Marketplace provides powerful search and filtering capabilities to help you find exactly the right trade partners for your business needs.
+
+<img src="/Marketplace.png" alt="Marketplace Search" />
+
+## Search Bar
+
+The main search bar accepts multiple query types:
+
+<Tabs>
+  <Tab title="Company Name">
+    Search by exact or partial company name:
+    ```
+    Tashkent Textiles
+    Silicon Valley
+    ```
+  </Tab>
+  
+  <Tab title="Product Keywords">
+    Search for specific products or services:
+    ```
+    organic cotton
+    dried fruits
+    textile machinery
+    ```
+  </Tab>
+  
+  <Tab title="Location">
+    Search by city, state, or region:
+    ```
+    Tashkent
+    California
+    Samarkand
+    ```
+  </Tab>
+</Tabs>
+
+## Filter Categories
+
+### Industry Filters
+
+Filter companies by their primary business sector:
+
+<CardGroup cols={3}>
+  <Card title="Textiles" icon="shirt">
+    Cotton, fabrics, garments, home textiles
+  </Card>
+  <Card title="Agriculture" icon="wheat">
+    Fresh produce, dried fruits, organic products
+  </Card>
+  <Card title="Manufacturing" icon="industry">
+    Industrial equipment, machinery, parts
+  </Card>
+  <Card title="Technology" icon="laptop">
+    Software, IT services, hardware
+  </Card>
+  <Card title="Food & Beverage" icon="utensils">
+    Food processing, beverages, ingredients
+  </Card>
+  <Card title="Logistics" icon="truck">
+    Freight, warehousing, customs
+  </Card>
+</CardGroup>
+
+### Location Filters
+
+<AccordionGroup>
+  <Accordion title="By Country" icon="flag">
+    - United States 🇺🇸
+    - Uzbekistan 🇺🇿
+  </Accordion>
+  
+  <Accordion title="By US State" icon="map">
+    - California
+    - New York
+    - Texas
+    - Illinois
+    - Florida
+    - And all other states
+  </Accordion>
+  
+  <Accordion title="By Uzbekistan Region" icon="map-location">
+    - Tashkent
+    - Samarkand
+    - Bukhara
+    - Fergana
+    - Andijan
+    - And all other regions
+  </Accordion>
+</AccordionGroup>
+
+### Certification Filters
+
+Find companies with specific quality certifications:
+
+<ResponseField name="ISO 9001" type="checkbox">
+  Quality management system certification
+</ResponseField>
+
+<ResponseField name="GOTS" type="checkbox">
+  Global Organic Textile Standard
+</ResponseField>
+
+<ResponseField name="OEKO-TEX" type="checkbox">
+  Textile safety certification
+</ResponseField>
+
+<ResponseField name="Fair Trade" type="checkbox">
+  Fair trade certified products
+</ResponseField>
+
+<ResponseField name="Organic" type="checkbox">
+  Organic certification (USDA, EU)
+</ResponseField>
+
+<ResponseField name="Halal" type="checkbox">
+  Halal certification for food products
+</ResponseField>
+
+### Company Size Filters
+
+<Tabs>
+  <Tab title="Small">
+    1-50 employees
+    <br />
+    Ideal for: Niche products, personalized service
+  </Tab>
+  <Tab title="Medium">
+    51-250 employees
+    <br />
+    Ideal for: Balanced capacity and flexibility
+  </Tab>
+  <Tab title="Large">
+    251-1000 employees
+    <br />
+    Ideal for: Large orders, established processes
+  </Tab>
+  <Tab title="Enterprise">
+    1000+ employees
+    <br />
+    Ideal for: Major contracts, global operations
+  </Tab>
+</Tabs>
+
+### Rating Filters
+
+Filter by minimum company rating:
+
+```javascript Rating Options
+{
+  "5_stars": "5.0 - Excellent",
+  "4_plus": "4.0+ - Very Good",
+  "3_plus": "3.0+ - Good",
+  "any": "Any Rating"
+}
+```
+
+### Membership Filters
+
+<CardGroup cols={2}>
+  <Card title="Premium Members" icon="crown">
+    Companies with premium membership
+  </Card>
+  <Card title="Verified Only" icon="shield-check">
+    Fully verified companies
+  </Card>
+  <Card title="Featured" icon="star">
+    Featured companies
+  </Card>
+  <Card title="Recently Active" icon="clock">
+    Active within last 7 days
+  </Card>
+</CardGroup>
+
+## Advanced Search Operators
+
+Use special operators for precise searches:
+
+<CodeGroup>
+
+```bash Exact Phrase
+"organic cotton fabric"
+# Finds exact phrase match
+```
+
+```bash Exclude Terms
+textiles -synthetic
+# Finds textiles but excludes synthetic
+```
+
+```bash Multiple Terms (OR)
+cotton | silk | wool
+# Finds any of these terms
+```
+
+```bash Field-Specific Search
+industry:textiles location:uzbekistan
+# Search specific fields
+```
+
+```bash Wildcard Search
+text*
+# Matches textile, textiles, texturing, etc.
+```
+
+</CodeGroup>
+
+## Combining Filters
+
+Create powerful queries by combining multiple filters:
+
+<Steps>
+  <Step title="Select Industry">
+    Choose your target industry (e.g., Textiles)
+  </Step>
+  <Step title="Add Location">
+    Filter by country or region (e.g., Uzbekistan)
+  </Step>
+  <Step title="Set Certifications">
+    Require specific certifications (e.g., GOTS, ISO 9001)
+  </Step>
+  <Step title="Choose Company Size">
+    Select appropriate company size for your needs
+  </Step>
+  <Step title="Set Minimum Rating">
+    Filter by minimum rating (e.g., 4.0+)
+  </Step>
+</Steps>
+
+## Saved Searches
+
+Save your search criteria for quick access:
+
+<AccordionGroup>
+  <Accordion title="Create Saved Search">
+    1. Configure your filters and search terms
+    2. Click "Save Search" button
+    3. Give it a descriptive name
+    4. Choose notification preferences
+  </Accordion>
+  
+  <Accordion title="Manage Saved Searches">
+    - View all saved searches from dashboard
+    - Edit search criteria
+    - Enable/disable notifications
+    - Delete unused searches
+  </Accordion>
+  
+  <Accordion title="Search Alerts">
+    Get notified when new companies match your criteria:
+    - Email notifications (daily or weekly)
+    - In-app notifications
+    - Push notifications (mobile)
+  </Accordion>
+</AccordionGroup>
+
+## Search Results
+
+### Sorting Options
+
+<ParamField path="sort" type="select">
+  - **Featured**: Premium members first
+  - **Newest**: Recently added companies
+  - **Rating**: Highest rated first
+  - **Activity**: Most active companies
+  - **Relevance**: Best match to search query
+</ParamField>
+
+### Results Per Page
+
+<ParamField path="per_page" type="select">
+  Choose how many results to display:
+  - 12 companies
+  - 24 companies
+  - 48 companies
+  - 96 companies
+</ParamField>
+
+## Filter Tips
+
+<Tip>
+  **Pro Search Tips:**
+  
+  1. **Start Broad**: Begin with general filters, then narrow down
+  2. **Use Multiple Filters**: Combine industry, location, and certifications
+  3. **Save Common Searches**: Save frequently used filter combinations
+  4. **Enable Alerts**: Get notified about new matching companies
+  5. **Check Activity**: Filter for recently active companies
+  6. **Verify Certifications**: Always verify important certifications independently
+</Tip>
+
+## Mobile Filtering
+
+Optimized filter experience on mobile:
+
+<Check>Collapsible filter panels</Check>
+<Check>Touch-friendly checkboxes</Check>
+<Check>Quick filter chips</Check>
+<Check>Saved filter presets</Check>
+<Check>One-tap clear all</Check>
+
+## Export Filtered Results
+
+Export your filtered results for offline analysis:
+
+<Steps>
+  <Step title="Apply Filters">
+    Set your desired search criteria
+  </Step>
+  <Step title="Select Export Format">
+    Choose CSV, Excel, or PDF
+  </Step>
+  <Step title="Choose Fields">
+    Select which company information to include
+  </Step>
+  <Step title="Download">
+    Download your customized export file
+  </Step>
+</Steps>
+
+<Warning>
+  Export limits: Basic members can export up to 100 companies. Premium members can export up to 1,000 companies per export.
+</Warning>
+
+## Search Analytics
+
+Track your search behavior:
+
+```json Search Insights
+{
+  "most_searched_industries": [
+    "Textiles",
+    "Agriculture",
+    "Manufacturing"
+  ],
+  "most_searched_locations": [
+    "Tashkent",
+    "California",
+    "Samarkand"
+  ],
+  "average_filters_used": 3.2,
+  "saved_searches": 5
+}
+```
+
+## Common Search Scenarios
+
+<Accordion title="Finding Textile Manufacturers in Uzbekistan">
+  **Filters:**
+  - Industry: Textiles
+  - Location: Uzbekistan
+  - Certifications: GOTS, OEKO-TEX
+  - Company Size: Medium to Large
+  - Rating: 4.0+
+</Accordion>
+
+<Accordion title="US Importers of Organic Products">
+  **Filters:**
+  - Industry: Agriculture or Food & Beverage
+  - Location: United States
+  - Certifications: Organic, Fair Trade
+  - Membership: Premium
+  - Activity: Recently Active
+</Accordion>
+
+<Accordion title="Technology Partners for Software Development">
+  **Filters:**
+  - Industry: Technology
+  - Location: Any
+  - Company Size: Small to Medium
+  - Rating: 4.5+
+  - Keywords: "software development" OR "IT consulting"
+</Accordion>
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card
+    title="Browse Companies"
+    icon="magnifying-glass"
+    href="/en/marketplace/browsing"
+  >
+    Learn effective browsing techniques
+  </Card>
+  <Card
+    title="Company Profiles"
+    icon="id-card"
+    href="/en/marketplace/company-profiles"
+  >
+    Understand company profile information
+  </Card>
+</CardGroup>

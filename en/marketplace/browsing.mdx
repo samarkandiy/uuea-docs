@@ -1,0 +1,307 @@
+---
+title: Browsing Companies
+description: 'Learn how to effectively browse and discover trade partners'
+---
+
+## Marketplace Navigation
+
+The UUEA Marketplace provides multiple ways to discover potential trade partners. This guide will help you navigate efficiently and find the right companies for your business needs.
+
+<img src="/Marketplace.png" alt="Marketplace Browse View" />
+
+## Browse Methods
+
+<Tabs>
+  <Tab title="Category Browse">
+    Browse companies by industry category:
+    
+    <Steps>
+      <Step title="Select Category">
+        Click on a category button (Textiles, Agriculture, Manufacturing, etc.)
+      </Step>
+      <Step title="View Results">
+        See all companies in that category with key information
+      </Step>
+      <Step title="Refine">
+        Use additional filters to narrow down results
+      </Step>
+    </Steps>
+  </Tab>
+  
+  <Tab title="Location Browse">
+    Find companies by geographic location:
+    
+    - Browse by country (USA 🇺🇸 or Uzbekistan 🇺🇿)
+    - Filter by state/region
+    - Search by city
+    - View companies on map
+  </Tab>
+  
+  <Tab title="Featured Browse">
+    Explore premium and featured companies:
+    
+    - Featured companies appear first
+    - Premium badge indicates upgraded members
+    - Verified badge shows completed verification
+    - New badge highlights recent additions
+  </Tab>
+</Tabs>
+
+## Company Cards
+
+Each company listing displays key information at a glance:
+
+<ResponseField name="Company Logo" type="image">
+  Visual brand identity
+</ResponseField>
+
+<ResponseField name="Company Name" type="text">
+  Official business name
+</ResponseField>
+
+<ResponseField name="Industry Badge" type="badge">
+  Primary business category with color coding
+</ResponseField>
+
+<ResponseField name="Location Flag" type="icon">
+  Country flag (🇺🇸 or 🇺🇿)
+</ResponseField>
+
+<ResponseField name="Description" type="text">
+  Brief business description (1-2 sentences)
+</ResponseField>
+
+<ResponseField name="Rating" type="number">
+  Average rating from 1.0 to 5.0 stars
+</ResponseField>
+
+<ResponseField name="View Profile Button" type="action">
+  Click to see full company profile
+</ResponseField>
+
+## Sorting Options
+
+Sort marketplace results by different criteria:
+
+<CodeGroup>
+
+```javascript Featured First (Default)
+{
+  "sort": "featured",
+  "order": "desc",
+  "description": "Premium members appear first, then by rating"
+}
+```
+
+```javascript Newest First
+{
+  "sort": "created_at",
+  "order": "desc",
+  "description": "Recently added companies appear first"
+}
+```
+
+```javascript Highest Rated
+{
+  "sort": "rating",
+  "order": "desc",
+  "description": "Companies with best reviews appear first"
+}
+```
+
+```javascript Most Active
+{
+  "sort": "activity",
+  "order": "desc",
+  "description": "Companies with recent activity appear first"
+}
+```
+
+</CodeGroup>
+
+## Quick Actions
+
+Perform actions directly from company cards:
+
+<CardGroup cols={2}>
+  <Card title="View Profile" icon="eye">
+    See complete company information
+  </Card>
+  <Card title="Send Message" icon="envelope">
+    Start a conversation
+  </Card>
+  <Card title="Save to Favorites" icon="heart">
+    Bookmark for later
+  </Card>
+  <Card title="Share" icon="share">
+    Share with team members
+  </Card>
+</CardGroup>
+
+## Pagination
+
+Navigate through large result sets:
+
+- **Results per page**: 12, 24, 48, or 96 companies
+- **Page navigation**: Previous, Next, or jump to specific page
+- **Infinite scroll**: Enable in settings for continuous browsing
+- **Total count**: See total number of matching companies
+
+## Saved Searches
+
+Save your search criteria for quick access:
+
+<Steps>
+  <Step title="Configure Search">
+    Set your desired filters and search terms
+  </Step>
+  <Step title="Save Search">
+    Click "Save Search" and give it a name
+  </Step>
+  <Step title="Enable Alerts">
+    Get notified when new companies match your criteria
+  </Step>
+  <Step title="Quick Access">
+    Access saved searches from your dashboard
+  </Step>
+</Steps>
+
+## Favorites & Lists
+
+Organize companies into custom lists:
+
+<AccordionGroup>
+  <Accordion title="Create Lists">
+    - Create unlimited custom lists
+    - Name lists by project, product, or criteria
+    - Add notes to each list
+    - Share lists with team members
+  </Accordion>
+  
+  <Accordion title="Add to Favorites">
+    - Click heart icon on any company card
+    - Automatically added to "Favorites" list
+    - Quick access from dashboard
+    - Receive updates about favorited companies
+  </Accordion>
+  
+  <Accordion title="Manage Lists">
+    - Rename or delete lists
+    - Move companies between lists
+    - Export list to CSV
+    - Print list for offline reference
+  </Accordion>
+</AccordionGroup>
+
+## Mobile Browsing
+
+Optimized experience on mobile devices:
+
+<Check>Touch-friendly card interface</Check>
+<Check>Swipe gestures for navigation</Check>
+<Check>Quick filter access</Check>
+<Check>Offline favorites access</Check>
+<Check>One-tap messaging</Check>
+
+## Browse Tips
+
+<Tip>
+  **Maximize Your Browsing Efficiency:**
+  
+  1. **Use Multiple Filters**: Combine industry, location, and certification filters for precise results
+  2. **Check Activity Status**: Look for "Active" badge indicating recent platform activity
+  3. **Read Reviews**: Check ratings and reviews before reaching out
+  4. **Save Searches**: Save common searches to track new matching companies
+  5. **Set Alerts**: Get notified when companies matching your criteria join
+  6. **Browse Regularly**: New companies are added daily
+</Tip>
+
+## Understanding Badges
+
+<CardGroup cols={3}>
+  <Card title="Premium" icon="crown">
+    Upgraded membership with enhanced features
+  </Card>
+  <Card title="Verified" icon="shield-check">
+    Completed full verification process
+  </Card>
+  <Card title="Featured" icon="star">
+    Featured placement in marketplace
+  </Card>
+  <Card title="New" icon="sparkles">
+    Joined within last 30 days
+  </Card>
+  <Card title="Active" icon="circle-check">
+    Active within last 7 days
+  </Card>
+  <Card title="Certified" icon="award">
+    Has quality certifications
+  </Card>
+</CardGroup>
+
+## Keyboard Shortcuts
+
+Speed up browsing with keyboard shortcuts:
+
+```bash
+# Navigation
+→ Next page
+← Previous page
+↑ Scroll up
+↓ Scroll down
+
+# Actions
+Enter - Open selected company profile
+S - Save to favorites
+M - Send message
+F - Apply filters
+/ - Focus search box
+Esc - Close modals
+```
+
+## Bulk Actions
+
+Perform actions on multiple companies:
+
+1. **Select Multiple**: Click checkboxes on company cards
+2. **Choose Action**: Add to list, export, or share
+3. **Confirm**: Review and confirm bulk action
+
+<Warning>
+  Bulk messaging is limited to prevent spam. Premium members can message up to 50 companies per day.
+</Warning>
+
+## Export Options
+
+Export company data for offline analysis:
+
+<ParamField path="format" type="select">
+  Choose export format: CSV, Excel, PDF, or JSON
+</ParamField>
+
+<ParamField path="fields" type="multiselect">
+  Select fields to include: Name, Industry, Location, Contact, Rating, etc.
+</ParamField>
+
+<ParamField path="limit" type="number">
+  Maximum companies to export (up to 1000 for Premium members)
+</ParamField>
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card
+    title="Advanced Search"
+    icon="filter"
+    href="/en/marketplace/search-filters"
+  >
+    Learn about advanced filtering options
+  </Card>
+  <Card
+    title="Company Profiles"
+    icon="id-card"
+    href="/en/marketplace/company-profiles"
+  >
+    Understand company profile details
+  </Card>
+</CardGroup>

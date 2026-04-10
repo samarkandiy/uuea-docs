@@ -1,0 +1,378 @@
+---
+title: Company Profiles
+description: 'Understanding company profiles and making informed partnership decisions'
+---
+
+<img src="/Business Profile.png" alt="Company Profile" />
+
+## Profile Overview
+
+Company profiles on UUEA provide comprehensive information about businesses, helping you make informed decisions about potential trade partnerships.
+
+## Profile Sections
+
+<Tabs>
+  <Tab title="Company Header">
+    **Key Information at a Glance:**
+    - Company logo and name
+    - Industry category badge
+    - Country flag (🇺🇸 or 🇺🇿)
+    - Average rating with review count
+    - Verification badges
+    - Premium membership indicator
+  </Tab>
+  
+  <Tab title="About Company">
+    **Business Overview:**
+    - Company description
+    - Year established
+    - Number of employees
+    - Annual revenue range
+    - Business registration details
+    - Company mission and values
+  </Tab>
+  
+  <Tab title="Products & Services">
+    **Offerings:**
+    - Product categories
+    - Service descriptions
+    - Production capacity
+    - Minimum order quantities
+    - Lead times
+    - Custom capabilities
+  </Tab>
+  
+  <Tab title="Certifications">
+    **Quality Standards:**
+    - ISO certifications
+    - Industry-specific certifications
+    - Quality management systems
+    - Environmental certifications
+    - Social compliance certificates
+  </Tab>
+</Tabs>
+
+## Profile Components
+
+### Company Information
+
+<ResponseField name="Business Name" type="text">
+  Official registered business name
+</ResponseField>
+
+<ResponseField name="Industry" type="badge">
+  Primary business sector with color-coded badge
+</ResponseField>
+
+<ResponseField name="Location" type="address">
+  Complete business address with city, state/region, and country
+</ResponseField>
+
+<ResponseField name="Established" type="year">
+  Year the company was founded
+</ResponseField>
+
+<ResponseField name="Employees" type="range">
+  Number of employees (e.g., 51-250)
+</ResponseField>
+
+<ResponseField name="Website" type="url">
+  Company website link
+</ResponseField>
+
+### Contact Information
+
+<CardGroup cols={2}>
+  <Card title="Office Address" icon="location-dot">
+    Physical business location
+  </Card>
+  <Card title="Phone Number" icon="phone">
+    Verified contact number
+  </Card>
+  <Card title="Email Address" icon="envelope">
+    Business email for inquiries
+  </Card>
+  <Card title="Social Media" icon="share-nodes">
+    LinkedIn, Facebook, Instagram links
+  </Card>
+</CardGroup>
+
+### Product Showcase
+
+<img src="/Vendor Shop.png" alt="Product Showcase" />
+
+Companies can display their products with:
+
+- **Product Images**: High-resolution photos
+- **Product Names**: Clear, descriptive titles
+- **Descriptions**: Detailed specifications
+- **Pricing**: Per unit pricing (meter, kg, piece)
+- **Availability**: In stock or lead time
+- **Inquire Button**: Direct contact option
+
+### Certifications & Compliance
+
+<AccordionGroup>
+  <Accordion title="Quality Certifications" icon="award">
+    - ISO 9001:2015 (Quality Management)
+    - ISO 14001 (Environmental Management)
+    - ISO 45001 (Occupational Health & Safety)
+    - Industry-specific standards
+  </Accordion>
+  
+  <Accordion title="Product Certifications" icon="certificate">
+    - GOTS (Global Organic Textile Standard)
+    - OEKO-TEX Standard 100
+    - Organic certifications (USDA, EU)
+    - Fair Trade certification
+    - Halal certification
+  </Accordion>
+  
+  <Accordion title="Compliance Documents" icon="file-certificate">
+    - Business licenses
+    - Export licenses
+    - Tax registration
+    - Insurance certificates
+    - Bank references
+  </Accordion>
+</AccordionGroup>
+
+### Reviews & Ratings
+
+<ResponseField name="Overall Rating" type="number">
+  Average rating from 1.0 to 5.0 stars
+</ResponseField>
+
+<ResponseField name="Total Reviews" type="number">
+  Number of verified reviews
+</ResponseField>
+
+<ResponseField name="Rating Breakdown" type="chart">
+  - 5 stars: XX%
+  - 4 stars: XX%
+  - 3 stars: XX%
+  - 2 stars: XX%
+  - 1 star: XX%
+</ResponseField>
+
+### Review Categories
+
+Reviews are broken down by:
+
+- **Communication**: Response time and clarity
+- **Product Quality**: Meeting specifications
+- **Delivery**: On-time delivery performance
+- **Professionalism**: Business conduct
+- **Value**: Price vs. quality ratio
+
+## Profile Actions
+
+<CardGroup cols={2}>
+  <Card title="Send Message" icon="envelope">
+    Start a direct conversation
+  </Card>
+  <Card title="Request Quote" icon="file-invoice">
+    Request formal pricing
+  </Card>
+  <Card title="Save to Favorites" icon="heart">
+    Bookmark for later
+  </Card>
+  <Card title="Share Profile" icon="share">
+    Share with team members
+  </Card>
+  <Card title="Schedule Meeting" icon="calendar">
+    Book a video call
+  </Card>
+  <Card title="View Shop" icon="store">
+    Browse product catalog
+  </Card>
+</CardGroup>
+
+## Verification Badges
+
+<Tabs>
+  <Tab title="Verified Badge">
+    <Check>Business registration confirmed</Check>
+    <Check>Contact information verified</Check>
+    <Check>Address validated</Check>
+    <Check>Documents reviewed</Check>
+  </Tab>
+  
+  <Tab title="Premium Badge">
+    <Check>Upgraded membership</Check>
+    <Check>Enhanced features</Check>
+    <Check>Priority support</Check>
+    <Check>Featured placement</Check>
+  </Tab>
+  
+  <Tab title="Certified Badge">
+    <Check>Quality certifications verified</Check>
+    <Check>Compliance documents validated</Check>
+    <Check>Third-party audits completed</Check>
+  </Tab>
+</Tabs>
+
+## Profile Completeness
+
+Profiles are rated on completeness:
+
+```javascript Profile Score
+{
+  "basic_info": 20,        // Name, industry, location
+  "description": 15,       // About company
+  "products": 20,          // Product listings
+  "certifications": 15,    // Quality certificates
+  "images": 15,            // Photos and media
+  "contact": 10,           // Contact details
+  "reviews": 5,            // Customer reviews
+  "total": 100
+}
+```
+
+<Tip>
+  **Complete profiles receive 3x more inquiries** than incomplete ones. Aim for 100% completion.
+</Tip>
+
+## Evaluating Profiles
+
+### Red Flags to Watch For
+
+<Warning>
+  Be cautious if a profile:
+  
+  - ❌ Has no business address
+  - ❌ Lacks contact information
+  - ❌ Shows no certifications
+  - ❌ Has very low ratings
+  - ❌ Has no product images
+  - ❌ Recently created with no history
+  - ❌ Makes unrealistic claims
+</Warning>
+
+### Green Flags (Good Signs)
+
+<Check>Complete profile (90%+ completion)</Check>
+<Check>Verified badge displayed</Check>
+<Check>Multiple quality certifications</Check>
+<Check>High ratings (4.5+)</Check>
+<Check>Detailed product information</Check>
+<Check>Professional photos</Check>
+<Check>Quick response time</Check>
+<Check>Active within last 7 days</Check>
+
+## Profile Analytics (For Your Profile)
+
+Track how others interact with your profile:
+
+<CardGroup cols={4}>
+  <Card title="Profile Views" icon="eye">
+    Total views this week
+  </Card>
+  <Card title="Contact Clicks" icon="phone">
+    Contact button clicks
+  </Card>
+  <Card title="Message Rate" icon="envelope">
+    Inquiry conversion rate
+  </Card>
+  <Card title="Shop Visits" icon="store">
+    Product catalog views
+  </Card>
+</CardGroup>
+
+## Comparing Profiles
+
+Use the compare feature to evaluate multiple companies:
+
+<Steps>
+  <Step title="Select Companies">
+    Choose 2-4 companies to compare
+  </Step>
+  <Step title="View Side-by-Side">
+    See key information in comparison table
+  </Step>
+  <Step title="Compare Metrics">
+    - Ratings and reviews
+    - Certifications
+    - Product offerings
+    - Pricing ranges
+    - Response times
+  </Step>
+  <Step title="Make Decision">
+    Choose the best fit for your needs
+  </Step>
+</Steps>
+
+## Mobile Profile View
+
+Optimized for mobile devices:
+
+<Check>Responsive layout</Check>
+<Check>Touch-friendly buttons</Check>
+<Check>Swipeable image galleries</Check>
+<Check>One-tap calling</Check>
+<Check>Quick message compose</Check>
+
+## Profile Best Practices
+
+### For Profile Owners
+
+<Tip>
+  **Optimize Your Profile:**
+  
+  1. **Complete Everything**: Aim for 100% profile completion
+  2. **Professional Photos**: Use high-quality images
+  3. **Detailed Descriptions**: Be specific about capabilities
+  4. **Update Regularly**: Keep information current
+  5. **Respond Quickly**: Reply to inquiries within 2 hours
+  6. **Collect Reviews**: Ask satisfied customers for reviews
+  7. **Showcase Certifications**: Display all quality certificates
+  8. **Add Products**: List your complete product range
+</Tip>
+
+### For Profile Viewers
+
+<Tip>
+  **Evaluate Effectively:**
+  
+  1. **Check Verification**: Look for verified badge
+  2. **Read Reviews**: Pay attention to recent reviews
+  3. **Verify Certifications**: Confirm with issuing authorities
+  4. **Review Products**: Check product quality and range
+  5. **Test Response**: Send a message to gauge responsiveness
+  6. **Compare Options**: Evaluate multiple companies
+  7. **Request Samples**: Ask for product samples before large orders
+  8. **Check References**: Request customer references
+</Tip>
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card
+    title="Set Up Your Profile"
+    icon="user-pen"
+    href="/en/vendors/profile-setup"
+  >
+    Create your company profile
+  </Card>
+  <Card
+    title="Browse Marketplace"
+    icon="store"
+    href="/en/marketplace/browsing"
+  >
+    Find trade partners
+  </Card>
+  <Card
+    title="Send Messages"
+    icon="envelope"
+    href="/en/vendors/messaging"
+  >
+    Learn communication best practices
+  </Card>
+  <Card
+    title="Upgrade to Premium"
+    icon="crown"
+    href="/en/membership/plans"
+  >
+    Get featured placement
+  </Card>
+</CardGroup>

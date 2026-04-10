@@ -1,0 +1,60 @@
+{
+  "name": "UUEA Marketplace",
+  "logo": {
+    "dark": "/logo/dark.png",
+    "light": "/logo/light.png"
+  },
+  "favicon": "/favicon.svg",
+  "customCss": [
+    "/custom.css"
+  ],
+  "colors": {
+    "primary": "#1EB53A",
+    "light": "#1EB53A",
+    "dark": "#002868",
+    "anchors": {
+      "from": "#1EB53A",
+      "to": "#002868"
+    }
+  },
+
+  "navigation": [
+    {
+      "group": "Getting Started",
+      "pages": [
+        "en/introduction",
+        "en/quickstart",
+        "en/features"
+      ]
+    },
+    {
+      "group": "Marketplace",
+      "pages": [
+        "en/marketplace/overview",
+        "en/marketplace/browsing",
+        "en/marketplace/search-filters",
+        "en/marketplace/company-profiles"
+      ]
+    },
+    {
+      "group": "Vendor Features",
+      "pages": [
+        "en/vendors/profile-setup",
+        "en/vendors/shop-management",
+        "en/vendors/product-showcase"
+      ]
+    },
+    {
+      "group": "Dashboard",
+      "pages": [
+        "en/dashboard/overview"
+      ]
+    },
+    {
+      "group": "Membership",
+      "pages": [
+        "en/membership/plans"
+      ]
+    }
+  ]
+}

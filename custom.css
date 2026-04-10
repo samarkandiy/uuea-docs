@@ -1,0 +1,33 @@
+/* Make logo 3x larger */
+.logo-container img,
+.logo img,
+[class*="logo"] img,
+img[alt*="logo"],
+img[alt*="Logo"] {
+  width: auto !important;
+  height: 60px !important;
+  max-height: 60px !important;
+  object-fit: contain !important;
+}
+
+/* Hide only external anchor links (not internal navigation) */
+a.nav-anchor[target="_blank"] {
+  display: none !important;
+}
+
+/* Hide the anchor links list container */
+ul.list-none:has(a.nav-anchor[target="_blank"]) {
+  display: none !important;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .logo-container img,
+  .logo img,
+  [class*="logo"] img,
+  img[alt*="logo"],
+  img[alt*="Logo"] {
+    height: 40px !important;
+    max-height: 40px !important;
+  }
+}

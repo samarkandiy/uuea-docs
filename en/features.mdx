@@ -1,0 +1,355 @@
+---
+title: Platform Features
+description: 'Comprehensive overview of UUEA Marketplace features and capabilities'
+---
+
+## Core Features
+
+UUEA Marketplace provides a complete suite of tools for international B2B trade between USA and Uzbekistan.
+
+### Marketplace Discovery
+
+<img src="/Marketplace.png" alt="UUEA Marketplace" />
+
+<CardGroup cols={2}>
+  <Card title="Verified Companies" icon="building">
+    Access a curated database of verified businesses across key industries
+  </Card>
+  <Card title="Advanced Search" icon="magnifying-glass">
+    Find partners using industry, location, product, and certification filters
+  </Card>
+  <Card title="Company Profiles" icon="id-card">
+    Detailed business information including products, certifications, and reviews
+  </Card>
+  <Card title="Real-time Updates" icon="clock">
+    New companies and products added daily
+  </Card>
+</CardGroup>
+
+### Communication Tools
+
+<AccordionGroup>
+  <Accordion title="Direct Messaging" icon="message">
+    Send messages directly to company decision-makers without intermediaries. Features include:
+    - Real-time chat interface
+    - File attachments (documents, images, PDFs)
+    - Message history and search
+    - Read receipts and typing indicators
+    - Mobile notifications
+  </Accordion>
+  
+  <Accordion title="Quote Requests" icon="file-invoice-dollar">
+    Request formal quotes for products or services:
+    - Specify quantity and requirements
+    - Set delivery timelines
+    - Request samples
+    - Compare multiple quotes
+    - Track quote status
+  </Accordion>
+  
+  <Accordion title="Meeting Scheduler" icon="calendar">
+    Schedule video calls and meetings:
+    - Integrated calendar
+    - Timezone conversion
+    - Video conferencing links
+    - Meeting reminders
+    - Follow-up notes
+  </Accordion>
+</AccordionGroup>
+
+## Vendor Features
+
+### Product Showcase
+
+<img src="/Vendor Shop.png" alt="Vendor Shop" />
+
+Create a professional online shop to display your products:
+
+<ResponseField name="Product Catalog" type="feature">
+  - Unlimited product listings
+  - High-resolution image galleries
+  - Detailed specifications
+  - Pricing per unit
+  - Inventory status
+  - Product categories
+</ResponseField>
+
+<ResponseField name="Shop Customization" type="feature">
+  - Custom shop URL
+  - Brand colors and logo
+  - Featured products
+  - Product collections
+  - Promotional banners
+</ResponseField>
+
+<ResponseField name="Inquiry Management" type="feature">
+  - Receive product inquiries
+  - Quote generation
+  - Order tracking
+  - Customer communication
+</ResponseField>
+
+### Business Profile
+
+<img src="/Business Profile.png" alt="Business Profile" />
+
+Build a comprehensive company profile:
+
+<Tabs>
+  <Tab title="Company Info">
+    - Business name and logo
+    - Company description
+    - Year established
+    - Number of employees
+    - Annual revenue
+    - Business licenses
+  </Tab>
+  <Tab title="Products & Services">
+    - Product categories
+    - Service offerings
+    - Certifications
+    - Quality standards
+    - Production capacity
+    - Minimum order quantities
+  </Tab>
+  <Tab title="Contact Details">
+    - Office locations
+    - Phone numbers
+    - Email addresses
+    - Website URL
+    - Social media links
+    - Business hours
+  </Tab>
+  <Tab title="Media Gallery">
+    - Company photos
+    - Factory tours
+    - Product images
+    - Certification documents
+    - Video presentations
+  </Tab>
+</Tabs>
+
+## Dashboard & Analytics
+
+<img src="/Vendor Dashboard.png" alt="Vendor Dashboard" />
+
+Track your performance with comprehensive analytics:
+
+### Key Metrics
+
+<CardGroup cols={4}>
+  <Card title="Profile Views" icon="eye">
+    Track how many times your profile was viewed
+  </Card>
+  <Card title="Connections" icon="users">
+    Monitor your growing network
+  </Card>
+  <Card title="Messages" icon="envelope">
+    Active conversations and response rate
+  </Card>
+  <Card title="Deals" icon="handshake">
+    Ongoing negotiations and closed deals
+  </Card>
+</CardGroup>
+
+### Analytics Charts
+
+<CodeGroup>
+
+```javascript Profile Views Chart
+{
+  "period": "7 days",
+  "data": {
+    "Monday": 142,
+    "Tuesday": 198,
+    "Wednesday": 167,
+    "Thursday": 243,
+    "Friday": 213,
+    "Saturday": 304,
+    "Sunday": 182
+  },
+  "total": 1449,
+  "growth": "+24%"
+}
+```
+
+```javascript Engagement Metrics
+{
+  "connections": {
+    "total": 248,
+    "growth": "+12%"
+  },
+  "conversations": {
+    "active": 42,
+    "growth": "+8%"
+  },
+  "response_rate": "94%",
+  "avg_response_time": "2.3 hours"
+}
+```
+
+</CodeGroup>
+
+### Activity Feed
+
+Monitor all platform activities in real-time:
+
+- New connection requests
+- Incoming messages
+- Profile views
+- Quote requests
+- Document shares
+- Meeting invitations
+
+## Membership Benefits
+
+### Basic Membership ($500/year)
+
+<Check>Full marketplace access</Check>
+<Check>Company profile listing</Check>
+<Check>Direct messaging</Check>
+<Check>Monthly newsletter</Check>
+<Check>Email support</Check>
+
+### Premium Membership ($1,200/year)
+
+<Check>Everything in Basic, plus:</Check>
+<Check>Featured profile placement</Check>
+<Check>Priority support (24/7)</Check>
+<Check>Export-import consulting (2 hrs/month)</Check>
+<Check>Exclusive networking events</Check>
+<Check>Trade mission invitations</Check>
+<Check>Advanced analytics</Check>
+
+<img src="/Membership Subscription.png" alt="Membership Plans" />
+
+## Search & Discovery
+
+### Advanced Filters
+
+Find the perfect trade partner using multiple filter criteria:
+
+<ParamField path="industry" type="select">
+  Filter by business sector: Textiles, Agriculture, Manufacturing, Technology, Food & Beverage, Logistics, Services
+</ParamField>
+
+<ParamField path="location" type="select">
+  Filter by country, state, or city
+</ParamField>
+
+<ParamField path="certifications" type="multiselect">
+  ISO 9001, GOTS, OEKO-TEX, Fair Trade, Organic, Halal, etc.
+</ParamField>
+
+<ParamField path="company_size" type="select">
+  Small (1-50), Medium (51-250), Large (251-1000), Enterprise (1000+)
+</ParamField>
+
+<ParamField path="rating" type="range">
+  Minimum rating from 1.0 to 5.0 stars
+</ParamField>
+
+### Search Operators
+
+Use advanced search syntax for precise results:
+
+```bash
+# Exact phrase match
+"organic cotton fabric"
+
+# Exclude terms
+textiles -synthetic
+
+# Multiple terms (OR)
+cotton | silk | wool
+
+# Industry specific
+industry:textiles location:uzbekistan
+
+# Certified companies only
+certified:iso9001
+```
+
+## Security & Trust
+
+<CardGroup cols={2}>
+  <Card title="Verified Profiles" icon="shield-check">
+    All companies undergo verification before listing
+  </Card>
+  <Card title="Secure Payments" icon="lock">
+    PCI-compliant payment processing via Stripe
+  </Card>
+  <Card title="Data Protection" icon="database">
+    GDPR and CCPA compliant data handling
+  </Card>
+  <Card title="Fraud Prevention" icon="user-shield">
+    AI-powered fraud detection and prevention
+  </Card>
+</CardGroup>
+
+## Mobile Experience
+
+Access UUEA on any device:
+
+- Responsive web design
+- Mobile-optimized interface
+- Touch-friendly navigation
+- Push notifications
+- Offline message drafts
+- Quick actions
+
+## Integration & API
+
+<Info>
+  API access is available for Premium members. Contact our team for API documentation and credentials.
+</Info>
+
+### Available Integrations
+
+- **CRM Systems**: Salesforce, HubSpot, Zoho
+- **Communication**: Slack, Microsoft Teams
+- **Analytics**: Google Analytics, Mixpanel
+- **Payment**: Stripe, PayPal
+- **Shipping**: FedEx, DHL, UPS
+
+## Support Resources
+
+<CardGroup cols={3}>
+  <Card title="Help Center" icon="circle-question" href="/en/help">
+    Searchable knowledge base
+  </Card>
+  <Card title="Video Tutorials" icon="video" href="/en/tutorials">
+    Step-by-step video guides
+  </Card>
+  <Card title="Webinars" icon="presentation" href="/en/webinars">
+    Live training sessions
+  </Card>
+  <Card title="Email Support" icon="envelope" href="mailto:support@usa-uzb.com">
+    24-48 hour response time
+  </Card>
+  <Card title="Priority Support" icon="headset">
+    Premium: 24/7 support
+  </Card>
+  <Card title="Community Forum" icon="comments" href="https://community.usa-uzb.com">
+    Connect with other members
+  </Card>
+</CardGroup>
+
+## Upcoming Features
+
+<Note>
+  We're constantly improving UUEA. Here's what's coming soon:
+</Note>
+
+**Coming Soon:**
+
+- AI-powered partner matching
+- Automated translation (20+ languages)
+- Virtual trade show platform
+- Blockchain-verified certifications
+- Escrow payment services
+- Mobile apps (iOS & Android)
+
+<Tip>
+  Have a feature request? [Submit your ideas](mailto:feedback@usa-uzb.com) and help shape the future of UUEA!
+</Tip>

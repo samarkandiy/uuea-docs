@@ -1,0 +1,389 @@
+---
+title: Profile Setup
+description: 'Create a compelling business profile that attracts trade partners'
+---
+
+<img src="/Business Profile.png" alt="Business Profile" />
+
+## Creating Your Company Profile
+
+Your company profile is your digital storefront on UUEA Marketplace. A complete, professional profile increases your visibility and attracts more qualified trade partners.
+
+## Profile Completion Checklist
+
+<Steps>
+  <Step title="Basic Information">
+    Add essential company details
+  </Step>
+  <Step title="Business Description">
+    Write a compelling company story
+  </Step>
+  <Step title="Products & Services">
+    List your offerings
+  </Step>
+  <Step title="Certifications">
+    Upload quality certificates
+  </Step>
+  <Step title="Media Gallery">
+    Add photos and videos
+  </Step>
+  <Step title="Contact Information">
+    Provide accurate contact details
+  </Step>
+</Steps>
+
+## Basic Information
+
+<ResponseField name="Company Name" type="text" required>
+  Your official registered business name
+</ResponseField>
+
+<ResponseField name="Industry" type="select" required>
+  Primary business sector:
+  - Textiles
+  - Agriculture
+  - Manufacturing
+  - Technology
+  - Food & Beverage
+  - Logistics
+  - Services
+</ResponseField>
+
+<ResponseField name="Company Logo" type="image" required>
+  Upload your company logo (PNG, JPG, or SVG)
+  - Recommended size: 500x500px
+  - Max file size: 2MB
+  - Square format preferred
+</ResponseField>
+
+<ResponseField name="Location" type="address" required>
+  Complete business address including:
+  - Street address
+  - City
+  - State/Region
+  - Postal code
+  - Country
+</ResponseField>
+
+<ResponseField name="Year Established" type="year">
+  Year your company was founded
+</ResponseField>
+
+<ResponseField name="Number of Employees" type="select">
+  - 1-50 (Small)
+  - 51-250 (Medium)
+  - 251-1000 (Large)
+  - 1000+ (Enterprise)
+</ResponseField>
+
+## Business Description
+
+Write a compelling description that highlights:
+
+<Accordion title="Company Overview">
+  - What your company does
+  - Your unique value proposition
+  - Years of experience
+  - Market position
+  - Key achievements
+</Accordion>
+
+<Accordion title="Mission & Values">
+  - Company mission statement
+  - Core values
+  - Business philosophy
+  - Commitment to quality
+</Accordion>
+
+<Accordion title="Capabilities">
+  - Production capacity
+  - Technical capabilities
+  - Quality standards
+  - Delivery capabilities
+</Accordion>
+
+<Tip>
+  **Writing Tips:**
+  - Keep it concise (300-500 words)
+  - Focus on benefits to partners
+  - Use specific numbers and facts
+  - Highlight unique strengths
+  - Avoid jargon and buzzwords
+</Tip>
+
+## Products & Services
+
+<CardGroup cols={2}>
+  <Card title="Product Categories" icon="box">
+    List all product categories you offer
+  </Card>
+  <Card title="Service Offerings" icon="handshake">
+    Describe services you provide
+  </Card>
+  <Card title="Production Capacity" icon="industry">
+    Specify your production volume
+  </Card>
+  <Card title="Minimum Orders" icon="calculator">
+    State minimum order quantities
+  </Card>
+</CardGroup>
+
+### Adding Products
+
+For each product, include:
+
+<ResponseField name="Product Name" type="text">
+  Clear, descriptive product name
+</ResponseField>
+
+<ResponseField name="Description" type="textarea">
+  Detailed product specifications
+</ResponseField>
+
+<ResponseField name="Images" type="images">
+  Multiple high-quality product photos
+</ResponseField>
+
+<ResponseField name="Pricing" type="number">
+  Price per unit (optional)
+</ResponseField>
+
+<ResponseField name="MOQ" type="number">
+  Minimum order quantity
+</ResponseField>
+
+## Certifications
+
+Upload quality certifications to build trust:
+
+<AccordionGroup>
+  <Accordion title="Quality Management" icon="award">
+    - ISO 9001:2015
+    - ISO 14001
+    - ISO 45001
+    - Industry-specific standards
+  </Accordion>
+  
+  <Accordion title="Product Certifications" icon="certificate">
+    - GOTS (Textiles)
+    - OEKO-TEX
+    - Organic certifications
+    - Fair Trade
+    - Halal/Kosher
+  </Accordion>
+  
+  <Accordion title="Business Documents" icon="file-certificate">
+    - Business license
+    - Export license
+    - Tax registration
+    - Insurance certificates
+  </Accordion>
+</AccordionGroup>
+
+<Warning>
+  All certificates must be current and valid. Expired certificates will be removed during verification.
+</Warning>
+
+## Media Gallery
+
+Add visual content to showcase your business:
+
+<Tabs>
+  <Tab title="Company Photos">
+    - Office/factory exterior
+    - Production facilities
+    - Warehouse/storage
+    - Team photos
+    - Equipment/machinery
+  </Tab>
+  
+  <Tab title="Product Images">
+    - Product photos
+    - Product in use
+    - Packaging
+    - Quality details
+    - Size variations
+  </Tab>
+  
+  <Tab title="Videos">
+    - Company introduction
+    - Factory tour
+    - Production process
+    - Product demonstrations
+    - Customer testimonials
+  </Tab>
+</Tabs>
+
+### Image Guidelines
+
+<Check>High resolution (minimum 1200px width)</Check>
+<Check>Good lighting and composition</Check>
+<Check>Professional appearance</Check>
+<Check>Accurate representation</Check>
+<Check>Optimized file size (under 5MB)</Check>
+
+## Contact Information
+
+<ResponseField name="Primary Email" type="email" required>
+  Main business email address
+</ResponseField>
+
+<ResponseField name="Phone Number" type="tel" required>
+  Business phone with country code
+</ResponseField>
+
+<ResponseField name="Website" type="url">
+  Company website URL
+</ResponseField>
+
+<ResponseField name="Social Media" type="urls">
+  - LinkedIn company page
+  - Facebook business page
+  - Instagram account
+  - Twitter/X handle
+</ResponseField>
+
+## Profile Optimization
+
+### SEO Best Practices
+
+<Tip>
+  **Improve Discoverability:**
+  
+  1. Use relevant keywords in description
+  2. Complete all profile fields
+  3. Add detailed product information
+  4. Upload high-quality images
+  5. Keep information up-to-date
+  6. Respond quickly to inquiries
+</Tip>
+
+### Profile Score
+
+Your profile is scored on completeness:
+
+```javascript Profile Scoring
+{
+  "basic_info": 20,        // Name, logo, location
+  "description": 15,       // Company description
+  "products": 20,          // Product listings
+  "certifications": 15,    // Quality certificates
+  "images": 15,            // Photos and videos
+  "contact": 10,           // Contact details
+  "activity": 5,           // Recent activity
+  "total": 100
+}
+```
+
+<Note>
+  **Profiles with 90%+ completion receive 3x more inquiries** than incomplete profiles.
+</Note>
+
+## Verification Process
+
+After completing your profile:
+
+<Steps>
+  <Step title="Submit for Review">
+    Click "Submit for Verification" button
+  </Step>
+  <Step title="Document Review">
+    Our team reviews your documents (1-2 business days)
+  </Step>
+  <Step title="Verification Call">
+    Brief phone call to confirm details (optional)
+  </Step>
+  <Step title="Approval">
+    Receive verified badge and go live
+  </Step>
+</Steps>
+
+### Verification Requirements
+
+<AccordionGroup>
+  <Accordion title="Business Registration">
+    Valid business registration documents from your country
+  </Accordion>
+  
+  <Accordion title="Contact Verification">
+    Working phone number and email address
+  </Accordion>
+  
+  <Accordion title="Address Verification">
+    Proof of business address (utility bill, lease agreement)
+  </Accordion>
+  
+  <Accordion title="Identity Verification">
+    ID of company representative or owner
+  </Accordion>
+</AccordionGroup>
+
+## Profile Maintenance
+
+Keep your profile current:
+
+<CardGroup cols={2}>
+  <Card title="Update Regularly" icon="rotate">
+    Review and update every 3 months
+  </Card>
+  <Card title="Add New Products" icon="plus">
+    List new offerings as available
+  </Card>
+  <Card title="Refresh Images" icon="camera">
+    Update photos annually
+  </Card>
+  <Card title="Renew Certificates" icon="certificate">
+    Upload renewed certifications
+  </Card>
+</CardGroup>
+
+## Common Mistakes to Avoid
+
+<Warning>
+  **Don't:**
+  
+  - ❌ Use low-quality or stock images
+  - ❌ Copy descriptions from other companies
+  - ❌ Provide inaccurate information
+  - ❌ Leave fields incomplete
+  - ❌ Use personal email addresses
+  - ❌ Ignore profile updates
+  - ❌ Forget to respond to inquiries
+</Warning>
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card
+    title="Set Up Your Shop"
+    icon="store"
+    href="/en/vendors/shop-management"
+  >
+    Create your product catalog
+  </Card>
+  <Card
+    title="Product Showcase"
+    icon="images"
+    href="/en/vendors/product-showcase"
+  >
+    Display products effectively
+  </Card>
+  <Card
+    title="Messaging Guide"
+    icon="envelope"
+    href="/en/vendors/messaging"
+  >
+    Communicate with partners
+  </Card>
+  <Card
+    title="Upgrade to Premium"
+    icon="crown"
+    href="/en/membership/plans"
+  >
+    Get featured placement
+  </Card>
+</CardGroup>
+
+<Check>
+  **Ready to create your profile?** Log in to your dashboard and start building your presence on UUEA Marketplace.
+</Check>
